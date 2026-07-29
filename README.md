@@ -1,26 +1,33 @@
 <div align="center">
 
-<img src="YOUR_BANNER_URL_HERE" width="100%" alt="Banner"/>
-
-# 👋 Hi, I'm YOUR_NAME
-
-### AI & Data Science Student • Full-Stack Developer • AI Enthusiast
-
-<p>
-  <em>
-    Building intelligent solutions that solve real-world problems through AI, software engineering, and continuous learning.
-  </em>
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:0D1117,35:1F6FEB,70:58A6FF,100:79C0FF&text=KARTHIKEYAN%20D&fontSize=65&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20•%20AI%20Engineer%20•%20Full%20Stack%20Developer&descAlignY=60&descSize=20"
+    width="100%"
+  />
 </p>
+
+<h3 align="center">
+Building intelligent software that solves real-world problems through
+Artificial Intelligence, scalable systems, and clean engineering.
+</h3>
+
+<p align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=900&lines=Artificial+Intelligence;Software+Engineering;Full+Stack+Development;Machine+Learning;Cloud+Computing;Open+Source+Contributor;Always+Building+Something+New+🚀"/>
+
+</p>
+
 
 <br>
 
-<a href="YOUR_LINKEDIN">
+<a href="https://www.linkedin.com/in/duraikarthikeyan/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="YOUR_LEETCODE">
+<a href="https://leetcode.com/u/Vj5fUfjTms/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:duraikarthikeyan16@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="YOUR_PORTFOLIO">
@@ -34,13 +41,13 @@
 # 🚀 About Me
 
 ```text
-🧑‍🎓 Name          : YOUR NAME
+🧑‍🎓 Name          : D KARTHIKEYAN
 
 🎓 Degree         : B.Tech Artificial Intelligence & Data Science
 
-🏫 College        : YOUR COLLEGE
+🏫 College        : Saveetha Engineering College 
 
-📍 Location       : YOUR CITY
+📍 Location       : Chennai
 
 💡 Interests      : Artificial Intelligence, Machine Learning,
                     Full-Stack Development, Cybersecurity
@@ -123,41 +130,9 @@
 
 ---
 
-# 📊 GitHub Analytics
 
-<p align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=transparent"/>
-
-</p>
-
-<p align="center">
-
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=transparent&hide_border=true"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact&hide_border=true"/>
-
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg"/>
-
-</p>
 
 ---
 
