@@ -62,19 +62,18 @@ Artificial Intelligence, scalable systems, and clean engineering.
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,html,css,sql"/>
+<img src="https://skillicons.dev/icons?i=python,java,c,js,ts,html,css,sql"/>
 </p>
 
-### Frameworks
-
+### Framework
 <p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,django,flask"/>
+<img src="https://skillicons.dev/icons?i=react,nodejs,django,flask"/>
 </p>
 
 ### AI & Data
 
 <p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,pandas,numpy"/>
 </p>
 
 - NumPy
@@ -126,7 +125,6 @@ Artificial Intelligence, scalable systems, and clean engineering.
 - 🏆 Win national hackathons
 - 🌍 Contribute to Open Source
 - 📖 Publish technical articles
-- 💼 Secure a top AI internship
 
 ---
 
